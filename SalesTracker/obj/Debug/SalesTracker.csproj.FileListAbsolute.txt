@@ -1,0 +1,11 @@
+C:\Users\bridg\source\repos\SalesTracker\bin\Debug\SalesTracker.exe.config
+C:\Users\bridg\source\repos\SalesTracker\bin\Debug\SalesTracker.exe
+C:\Users\bridg\source\repos\SalesTracker\bin\Debug\SalesTracker.pdb
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.csproj.AssemblyReference.cache
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.Form1.resources
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.Properties.Resources.resources
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.csproj.GenerateResource.cache
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.csproj.CoreCompileInputs.cache
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.exe
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.pdb
+C:\Users\bridg\source\repos\SalesTracker\obj\Debug\SalesTracker.exe.config
